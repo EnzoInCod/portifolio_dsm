@@ -14,6 +14,19 @@
     <style>
 
 .brand span a:hover {
+    .brand a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.brand span a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.brand span a:hover {
+    text-decoration: underline;
+}
     text-decoration: underline;
 }
 
@@ -500,18 +513,21 @@
 
     <!-- CABEÇALHO COM NAVEGAÇÃO -->
     <header class="header">
-        <div class="container">
-            <a href="#" class="brand">Portfólio - DSM <span>| Fatec Araras</span></a>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#eventos">Eventos</a></li>
-                    <li><a href="#equipe">Equipe</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
+    <div class="container">
+        <div class="brand">
+            <a href="#">Portfólio - DSM</a>
+            <span>| <a href="https://fatecararas.cps.sp.gov.br/" target="_blank" rel="noopener noreferrer">Fatec</a> Araras</span>
         </div>
-    </header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#equipe">Equipe</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
 
     <main class="container">
         <!-- SEÇÃO SOBRE MINIMALISTA -->
